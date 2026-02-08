@@ -1,0 +1,104 @@
+:root {
+  /* Цветовая палитра - Fintech Dark Theme */
+  --bg-primary: #000000;
+  --bg-surface: #0D0D0D;
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --bg-hover: rgba(255, 255, 255, 0.06);
+  
+  --accent-primary: #22C55E;
+  --accent-primary-hover: #16A34A;
+  --accent-secondary: #EAB308;
+  --accent-glow: rgba(34, 197, 94, 0.3);
+  --accent-glow-lg: rgba(34, 197, 94, 0.5);
+  
+  --text-primary: #FFFFFF;
+  --text-secondary: rgba(255, 255, 255, 0.6);
+  --text-muted: rgba(255, 255, 255, 0.4);
+  
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-backdrop: blur(20px) saturate(180%);
+  
+  --danger: #EF4444;
+  --danger-light: #F87171;
+  --warning: #EAB308;
+  --info: #3B82F6;
+  
+  /* Отступы */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  
+  /* Радиусы - большие для fintech стиля */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+  
+  /* Тени */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -4px rgba(0, 0, 0, 0.4);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 20px var(--accent-glow);
+  --shadow-glow-lg: 0 0 40px var(--accent-glow-lg);
+  
+  /* Градиенты */
+  --gradient-primary: linear-gradient(135deg, var(--accent-primary) 0%, #16A34A 100%);
+  --gradient-surface: linear-gradient(180deg, var(--bg-surface) 0%, rgba(13, 13, 13, 0.8) 100%);
+  --gradient-glow: radial-gradient(circle at 50% 0%, rgba(34, 197, 94, 0.15) 0%, transparent 50%);
+  --gradient-text: linear-gradient(135deg, var(--text-primary), var(--text-secondary));
+  
+  /* Шрифты */
+  --font-mono: 'Fira Code', 'Monaco', 'Consolas', monospace;
+  --font-sans: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Размеры шрифтов */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  
+  /* Высота строк */
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  
+  /* Z-index */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-nav: 300;
+  --z-modal: 400;
+  --z-popover: 500;
+  --z-toast: 600;
+  --z-auth: 9999;
+  
+  /* Переходы */
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 250ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 350ms cubic-bezier(0.16, 1, 0.3, 1);
+  
+  /* Размеры элементов */
+  --nav-height: 4.5rem;
+  --header-height: 3.5rem;
+  --input-height: 56px;
+  --button-height: 56px;
+  --max-content-width: 600px;
+}
+
+/* Типы смен */
+[data-shift-type="day"] { --shift-color: var(--info); }
+[data-shift-type="night"] { --shift-color: var(--accent-primary); }
+[data-shift-type="holiday"] { --shift-color: var(--warning); }
+[data-shift-type="off"] { --shift-color: var(--text-muted); }
+[data-shift-type="overtime"] { --shift-color: var(--danger); }

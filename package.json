@@ -1,0 +1,15 @@
+{
+  "name": "jdsm-assistant",
+  "version": "1.0.0",
+  "description": "Личный ассистент для машиниста ЖДСМ техники",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор иконок ЖДСМ Ассистент</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #0F172A;
+            color: #F8FAFC;
+            padding: 2rem;
+            text-align: center;
+        }
+        .icon-container {
+            display: inline-block;
+            margin: 1rem;
+            background: #1E293B;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+        .icon-container svg {
+            display: block;
+        }
+        .icon-label {
+            margin-top: 0.5rem;
+            font-size: 0.875rem;
+            color: #94A3B8;
+        }
+        button {
+            background: #22C55E;
+            color: #0F172A;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 2rem;
+        }
+        button:hover {
+            background: #16A34A;
+        }
+        .instructions {
+            max-width: 600px;
+            margin: 2rem auto;
+            text-align: left;
+            background: #1E293B;
+            padding: 1.5rem;
+            border-radius: 8px;
+            line-height: 1.6;
+        }
+        code {
+            background: #020617;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>Генератор иконок ЖДСМ Ассистент</h1>
+    
+    <div id="icons"></div>
+    
+    <div class="instructions">
+        <h3>Инструкция:</h3>
+        <ol>
+            <li>Нажмите правой кнопкой на каждую иконку выше</li>
+            <li>Выберите "Сохранить изображение как..."</li>
+            <li>Сохраните с именем, указанным под иконкой</li>
+            <li>Поместите файлы в папку <code>icons/</code></li>
+        </ol>
+        <p>Или используйте онлайн-конвертер: <a href="https://www.figma.com" target="_blank" style="color: #22C55E;">Figma</a> или <a href="https://cloudconvert.com/svg-to-png" target="_blank" style="color: #22C55E;">CloudConvert</a></p>
+    </div>
+
+    <script>
+        const sizes = [72, 96, 128, 144, 152, 192, 384, 512];
+        const container = document.getElementById('icons');
+        
+        const svgContent = `
+            <rect width="512" height="512" fill="#0F172A" rx="64"/>
+            <path d="M128 320 L256 128 L384 320" stroke="#22C55E" stroke-width="32" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="256" cy="320" r="48" fill="#22C55E"/>
+            <rect x="200" y="320" width="112" height="64" rx="8" fill="#22C55E"/>
+            <rect x="160" y="352" width="32" height="48" rx="8" fill="#1E293B"/>
+            <rect x="320" y="352" width="32" height="48" rx="8" fill="#1E293B"/>
+        `;
+        
+        sizes.forEach(size => {
+            const div = document.createElement('div');
+            div.className = 'icon-container';
+            div.innerHTML = `
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="${size}" height="${size}">
+                    ${svgContent}
+                </svg>
+                <div class="icon-label">icon-${size}x${size}.png</div>
+            `;
+            container.appendChild(div);
+        });
+    </script>
+</body>
+</html>
